@@ -1,0 +1,4 @@
+*.None
+__sim__
+__pycache__
+.pytest_cache

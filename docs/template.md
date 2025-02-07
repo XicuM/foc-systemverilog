@@ -1,0 +1,27 @@
+# Template architecture
+
+- .vscode: settings for vscode
+- docs: general documentation
+- hw:
+  - board_files
+    - cora_z7_10
+    - zturn
+  - constraints
+    - cora_z7_10
+    - zturn
+- scripts: scripts for automation
+- projects
+  - project1: project1 files (submodule)
+    - vitis
+      - workspace
+      - src
+      - test
+    - vivado
+      - src 
+      - test
+      - project
+        - project.xpr
+    - config.tcl
+  - project2: project2 files (submodule)
+  - ...
+- 
