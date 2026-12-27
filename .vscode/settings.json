@@ -1,10 +1,11 @@
 {
     "python.testing.pytestArgs": [
         "-s",
-        "vivado/src",
-        "vivado/tests"
+        "rtl",
+        "tests"
     ],
     "python.testing.unittestEnabled": false,
     "python.testing.pytestEnabled": true,
-    "python.analysis.autoImportCompletions": true
+    "python.analysis.autoImportCompletions": true,
+    "cmake.ignoreCMakeListsMissing": true
 }

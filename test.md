@@ -1,0 +1,38 @@
+- [ ] top
+    - [ ] foc
+        - ctrl:
+            - [ ] current_ctrl
+            - [x] pi_controller
+            - [ ] pi_controller_antiwindup
+        - [ ] current_reference
+            - [ ] current_observer
+            - [x] mtpa
+            - [ ] torque_equation
+        - [ ] speed_estimator
+        - svpwm:
+            - [ ] space_vector
+            - [x] sector_selector
+            - [x] triangle_wave
+    - [ ] hil
+        - [ ] battery
+        - [ ] pmsm_model
+        - inverter:
+            - [ ] dead_time
+            - [ ] inverter_model
+    - math:
+        - [x] freq_divider
+        - [x] magnitude
+        - [x] sine_lut
+        - float:
+            - [x] fixed_to_float
+            - [x] float_to_fixed
+        - reciprocal:
+            - [x] reciprocal_lut
+        - sqrt:
+            - [x] sqrt_lut
+            - [ ] sqrt_cordic
+        - transforms:
+            - [x] clarke
+            - [ ] cordic_rotation
+            - [x] inv_clarke
+            - [x] prerotation

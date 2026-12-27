@@ -1,0 +1,6 @@
+cocotb
+matplotlib
+numpy
+pytest
+PyYAML
+tabulate

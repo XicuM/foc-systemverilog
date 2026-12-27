@@ -1,8 +1,0 @@
-plot: true
-sim: verilator
-build_args: 
-  - --relative-includes
-  - --Wno-WIDTHTRUNC 
-  - --Wno-ALWCOMBORDER
-  - --Wno-WIDTHEXPAND
-  - --Wno-UNOPTFLAT
